@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+ overflow-x: hidden;
+}
+
+
+
+.navbar{
+  display:flex;
+  flex-direction: row;
+  margin-top: 30px;
+}
+
+.image{
+  margin-left: 200px;
+}
+
+.image img{
+  height :60px;
+  width: 200px;
+}
+
+.navbar_button{
+  margin-left: 40%;
+  display: flex;
+  flex-direction: row;
+  margin-top: 0.5%;
+}
+
+.navbar_button .createaccount{
+  border: 1px solid rgb(25, 165, 170);
+  border-radius: 10px;
+  background-color:rgb(25, 165, 170) ;
+  color: white;
+  text-align: center;
+  align-items: center;
+  height: 20px;
+  width: 200px;
+  margin-right: 10px;
+  padding: 10px 0;
+}
+
+.navbar_button .login{
+  border: 1px solid rgb(25, 165, 170);
+  border-radius: 10px;
+ 
+  color:rgb(25, 165, 170);
+  text-align: center;
+  align-items: center;
+  height: 20px;
+  width: 140px;
+  margin-right: 10px;
+  padding: 10px 0;
+}
+/* RESET & GENERAL STYLES */
+/* FIRST PAGE */
+.firstpage {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 60px; /* reduced padding */
+  background: linear-gradient(to right, #d8f1e8, #fdfaf1);
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT SECTION */
+.left-section {
+  display: flex;
+  align-items: center;
+  padding-right: 150px; /* reduced */
+  margin-top: 60px;
+}
+
+.side-images {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* reduced gap */
+}
+
+.side-images img {
+  width: 100px; /* reduced */
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+.main-image {
+  margin-left: 20px; /* reduced */
+}
+
+.main-image img {
+  width: 400px; /* reduced */
+  height: 400px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  max-width: 400px; /* reduced */
+}
+
+.right-section h1 {
+  font-size: 40px; /* reduced */
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 24px; /* reduced */
+  margin: 5px 0 10px;
+  color: #444;
+}
+
+.right-section h2 {
+  font-size: 20px; /* reduced */
+  margin: 8px 0;
+}
+
+.shipping {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 18px; /* reduced */
+}
+
+/* ORDER CONTROLS */
+.order-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* reduced */
+  margin-bottom: 15px;
+}
+
+.order-controls1 {
+  border: 1px solid white;
+  border-radius: 5px;
+}
+
+.order-controls .order-controls1 button {
+  border: 1px solid #ccc;
+  background: rgb(219, 214, 214);
+  cursor: pointer;
+  font-size: 32px; /* reduced */
+  width: 50px; /* reduced */
+  border-radius: 5px;
+}
+
+.order-controls span {
+  font-size: 32px; /* reduced */
+}
+
+.order-btn {
+  background: rgb(25, 165, 170);
+  width: 250px; /* reduced */
+  color: white;
+  border: none;
+  padding: 8px 20px; /* reduced */
+  font-size: 20px; /* reduced */
+  cursor: pointer;
+  margin-left: 10px; /* reduced */
+  border-radius: 8px; /* slightly smaller */
+}
+
+/* PAYMENT ICONS */
+.payment-icons {
+  display: flex;
+  gap: 8px; /* reduced */
+  margin: 12px 0;
+  border-radius: 12px; /* slightly smaller */
+}
+
+.payment-icons img {
+  width: 40px; /* reduced */
+  height: auto;
+  border-radius: 12px;
+}
+
+/* FEATURES LIST */
+.features {
+  list-style-type: disc;
+  padding-left: 15px; /* reduced */
+  color: #333;
+  line-height: 1.4; /* slightly tighter */
+  font-size: 18px; /* reduced */
+}
+
+/* CALLBACK BUTTON */
+.callback {
+  margin-top: 15px; /* reduced */
+  height: 30px; /* reduced */
+  border-radius: 8px; /* reduced */
+  background-color: rgb(25, 165, 170);
+  font-size: 20px; /* reduced */
+  padding: 8px 110px; /* reduced */
+  color: white;
+  cursor: pointer;
+}
+/* SECOND PAGE */
+.secondpage {
+  text-align: center;
+  padding: 50px 20px; /* reduced padding */
+  background: linear-gradient(to bottom, #d8f1e8, #fdfaf1);
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+.secondpage h2 {
+  font-size: 42px; /* reduced */
+  font-weight: bold;
+  margin-bottom: 10px; /* reduced */
+}
+
+/* Paragraphs */
+.secondpage p {
+  max-width: 1000px; /* slightly smaller width */
+  margin: 0 auto 20px; /* reduced margin */
+  font-size: 25px; /* smaller font */
+  color: #444;
+  line-height: 1.4; /* slightly tighter */
+}
+
+/* Chart image */
+.chart-container img {
+  max-width: 600px; /* smaller */
+  width: 90%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* DNA BOX */
+.dna {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px; /* reduced */
+  margin-left: 100px; /* reduced */
+  width: 1000px; /* smaller width */
+  height: 350px; /* smaller height */
+  background-color: #ffffff;
+  border-radius: 25px; /* slightly smaller radius */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Left side text */
+.dna-left {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  margin-left: 50px; /* reduced */
+  margin-top: 80px; /* reduced */
+}
+
+.dna-left p {
+  margin: 0;
+}
+
+.dna-left .dna-left-blue {
+  font-size: 28px; /* smaller */
+  color: rgb(25, 165, 170);
+  margin-bottom: 15px; /* reduced */
+}
+
+/* Right side image */
+.dna-right {
+  display: flex;
+  margin-top: 60px; /* reduced */
+  margin-right: 30px; /* reduced */
+}
+
+.dna-right img {
+  height: 200px; /* smaller */
+  width: 300px; /* smaller */
+  border-radius: 10px;
+  object-fit: cover;
+}
+/* THIRD PAGE */
+.thirdpage {
+  text-align: center;
+  padding: 50px 20px; /* reduced padding */
+  background-color: #d8f1e8;
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+.thirdpage h2 {
+  font-size: 36px; /* reduced from 54px */
+  font-weight: bold;
+  margin-bottom: 10px; /* reduced */
+}
+
+/* Paragraphs */
+.thirdpage p {
+  max-width: 1000px; /* reduced from 1200px */
+  margin: 0 auto 20px; /* reduced bottom margin */
+  font-size: 20px; /* reduced from 28px */
+  color: #444;
+  line-height: 1.4; /* slightly tighter */
+}
+
+/* Blank container */
+.blank {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px; /* reduced from 50px */
+  margin-left: 300px; /* reduced from 360px */
+  width: 700px; /* reduced from 900px */
+  height: 400px; /* reduced from 500px */
+  background-color: #ffffff;
+  border-radius: 25px; /* reduced from 35px */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.fourth-page {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('./assets/map.png'); /* path to your image */
+  background-size: cover;      /* make it cover the whole page */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat;
+}
+
+.fourth-page h2{
+  text-align: center;
+  font-size: 40px;
+  margin: 30px 0;
+
+}
+/* 
+.iframe-container{
+height: 500px;
+width: 500px;
+} */
+
+.iframe-container{
+  margin-top:40px ;
+}
